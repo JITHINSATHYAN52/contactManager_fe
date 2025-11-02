@@ -1,0 +1,1 @@
+export const BaseUrl="https://contactmanager-be-lzk3.onrender.com"
